@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build
+.nexport/
+.DS_Store
+*.log
+
+# IDE
+.idea/
+.vscode/
